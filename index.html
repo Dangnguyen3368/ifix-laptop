@@ -99,6 +99,9 @@
   .price { display: flex; align-items: baseline; gap: 8px; margin-top: auto; }
   .price b { color: #dc2626; font-size: 1.2rem; font-weight: 800; }
   .price s { color: var(--muted); font-size: .88rem; }
+  .bh { font-size: .8rem; color: var(--muted); background: #f8fafc; border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+  .bh b { color: var(--ok); font-weight: 700; }
+  .card.is-sold .bh { display: none; }
   .card .btn { width: 100%; padding: 10px; }
 
   /* Why / policy */
@@ -112,6 +115,16 @@
   .policy-grid b { display: block; font-size: 1.5rem; font-weight: 800; color: var(--brand); line-height: 1.2; }
   .policy-grid span { color: var(--muted); font-size: .93rem; }
   @media (max-width: 820px) { .policy-grid { grid-template-columns: 1fr; } }
+  .plans { margin-top: 16px; }
+  .plans h4 { margin-bottom: 8px; }
+  .plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .plans-grid div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .plans-grid .hot { border-color: var(--brand); box-shadow: 0 0 0 1px var(--brand); }
+  .plans-grid b { display: block; font-size: 1.1rem; font-weight: 800; color: var(--brand); }
+  .plans-grid em { display: block; font-style: normal; font-weight: 700; color: #dc2626; margin: 2px 0 4px; }
+  .plans-grid span { color: var(--muted); font-size: .9rem; }
+  .plans small { display: block; color: var(--muted); margin-top: 8px; font-size: .85rem; }
+  @media (max-width: 820px) { .plans-grid { grid-template-columns: 1fr; } }
   .buy { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 32px; margin-bottom: 56px; }
   .buy .pill { background: #fef3c7; color: #92400e; }
   .steps { list-style: none; counter-reset: s; display: grid; gap: 12px; margin: 4px 0 22px; }
@@ -238,6 +251,15 @@
         <div><b>7 ngày</b><span>Đổi máy hoặc trả lại nếu máy có sự cố, hoặc không đúng như shop đã cam kết.</span></div>
         <div><b>2 cơ sở</b><span>Mang máy tới Hà Nội hoặc Thanh Hóa, hoặc nhắn Zalo để được hỗ trợ.</span></div>
       </div>
+      <div class="plans">
+        <h4>Muốn yên tâm lâu hơn? Mua thêm gói bảo hành</h4>
+        <div class="plans-grid">
+          <div><b>Cơ bản · 1 tháng</b><em>Miễn phí</em><span>Đã gồm trong giá bán. Đổi trả trong 7 ngày.</span></div>
+          <div><b>Gói 6 tháng</b><em>+3% giá máy</em><span>Tối thiểu 300.000đ. Vẫn đổi trả trong 7 ngày đầu.</span></div>
+          <div class="hot"><b>Gói 12 tháng</b><em>+6% giá máy</em><span>Tối thiểu 500.000đ. Vẫn đổi trả trong 7 ngày đầu.</span></div>
+        </div>
+        <small>Phụ phí từng máy hiện ngay dưới giá bán. Bảo hành phần cứng, sửa hoặc thay linh kiện miễn phí tại shop. Không áp dụng khi máy bị rơi vỡ, vào nước, tự ý sửa chữa, và không bảo hành độ chai pin. Chọn gói khi mua máy.</small>
+      </div>
     </div>
     <div class="box">
       <h3>Vì sao nên mua laptop hàng US?</h3>
@@ -290,7 +312,7 @@
     <details><summary>Máy cũ hàng US có bền không?</summary><p>Đây là dòng máy doanh nghiệp Mỹ, thiết kế để chạy liên tục nhiều năm. Shop test kỹ từng máy trước khi bán.</p></details>
     <details><summary>Có được xem máy trước khi mua không?</summary><p>Có. Bạn ghé một trong hai cơ sở ở Hà Nội hoặc Thanh Hóa để xem và dùng thử, hoặc nhắn Zalo để nhận ảnh và video máy thật.</p></details>
     <details><summary>Máy trạm (Precision, ZBook) khác gì laptop thường?</summary><p>Máy trạm có CPU mạnh, card đồ họa chuyên dụng (RTX, Quadro), tản nhiệt tốt, hợp chạy AutoCAD, SolidWorks, Revit, Photoshop, Premiere, 3ds Max.</p></details>
-    <details><summary>Bảo hành thế nào?</summary><p>Mọi máy được bảo hành phần cứng 1 tháng. Trong 7 ngày đầu, nếu máy có sự cố hoặc không đúng như shop đã cam kết (cấu hình, tình trạng, pin…), bạn được đổi máy khác hoặc trả lại máy.</p></details>
+    <details><summary>Bảo hành thế nào?</summary><p>Mọi máy được bảo hành phần cứng 1 tháng. Trong 7 ngày đầu, nếu máy có sự cố hoặc không đúng như shop đã cam kết (cấu hình, tình trạng, pin…), bạn được đổi máy khác hoặc trả lại máy. Khi mua, bạn có thể chọn thêm gói 6 tháng (+3% giá máy, tối thiểu 300.000đ) hoặc 12 tháng (+6% giá máy, tối thiểu 500.000đ); phụ phí từng máy hiện ngay dưới giá bán.</p></details>
   </section>
 
   <section id="lien-he" class="contact">
@@ -400,6 +422,11 @@
   const CACHE_KEY = "ifix-ds-may";
 
   const fmt = n => n ? n.toLocaleString("vi-VN") + "đ" : "Liên hệ";
+  // Gói bảo hành mua thêm: % giá bán, làm tròn lên 50.000đ, có mức tối thiểu (chủ shop chốt 2026-12-01)
+  const WARRANTY = [{ months: 6, pct: 0.03, min: 300000 }, { months: 12, pct: 0.06, min: 500000 }];
+  const bhFee = (price, w) => Math.max(w.min, Math.ceil(price * w.pct / 50000) * 50000);
+  const short = n => n >= 1e6 ? (n / 1e6).toLocaleString("vi-VN", { maximumFractionDigits: 2 }) + "tr" : n / 1000 + "k";
+  const bhLine = p => p.price ? WARRANTY.map(w => `${w.months} tháng <b>+${short(bhFee(p.price, w))}</b>`).join(" · ") : "";
   const zaloUrl = `https://zalo.me/${SHOP.phone}`;
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -535,6 +562,7 @@
           </ul>
           ${alts.length ? `<div class="alt"><p>Máy tương tự còn hàng:</p>${alts.map(q => `<a href="#may-${slug(q)}" data-go="${slug(q)}">${esc(q.name)}<span>${fmt(q.price)}</span></a>`).join("")}</div>` : ""}
           <div class="price"><b>${fmt(p.price)}</b></div>
+          ${p.price && !p.sold ? `<div class="bh">🛡️ BH 1 tháng. Thêm: ${bhLine(p)}</div>` : ""}
           <button class="btn ${p.sold ? "btn-ghost" : "btn-primary"}">${p.sold ? "🔔 Báo khi có máy giống vậy" : "💬 Hỏi mua qua Zalo"}</button>
         </div>`;
       const im = el.querySelector("img");
